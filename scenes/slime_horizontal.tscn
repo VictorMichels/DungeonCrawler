@@ -1,0 +1,66 @@
+[gd_scene load_steps=9 format=3 uid="uid://cpio771da8tio"]
+
+[ext_resource type="Texture2D" uid="uid://or0de4tx46py" path="res://assets/DampDungeons/Animations/Dungeon_Slimes1.png" id="1_3gudj"]
+[ext_resource type="Script" path="res://scripts/slime_horizontal.gd" id="1_321yc"]
+[ext_resource type="PackedScene" uid="uid://bro0jp3tvpahs" path="res://scenes/dmg_zone.tscn" id="2_71bij"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0onp2"]
+atlas = ExtResource("1_3gudj")
+region = Rect2(144, 96, 24, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j0flv"]
+atlas = ExtResource("1_3gudj")
+region = Rect2(168, 96, 24, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1k1hm"]
+atlas = ExtResource("1_3gudj")
+region = Rect2(192, 96, 24, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_x7ix6"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0onp2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j0flv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1k1hm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j0flv")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_u5tkn"]
+radius = 6.0
+
+[node name="slime_horizontal" type="CharacterBody2D"]
+z_index = 5
+script = ExtResource("1_321yc")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(-1, -15)
+sprite_frames = SubResource("SpriteFrames_x7ix6")
+autoplay = "default"
+frame = 2
+frame_progress = 0.913422
+flip_h = true
+
+[node name="dmg_zone" parent="." instance=ExtResource("2_71bij")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="dmg_zone"]
+position = Vector2(-1, -6)
+shape = SubResource("CircleShape2D_u5tkn")
+
+[node name="RayCastR" type="RayCast2D" parent="."]
+position = Vector2(0, -5)
+target_position = Vector2(10, 0)
+
+[node name="RayCastL" type="RayCast2D" parent="."]
+position = Vector2(0, -5)
+target_position = Vector2(-12, 0)

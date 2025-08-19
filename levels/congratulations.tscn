@@ -1,0 +1,121 @@
+[gd_scene load_steps=10 format=3 uid="uid://bwckr8k8txhhu"]
+
+[ext_resource type="Script" path="res://scripts/congratulations.gd" id="1_tei8m"]
+[ext_resource type="TileSet" uid="uid://bvpp1ovj6viig" path="res://levels/dungeon.tres" id="2_5xxh1"]
+[ext_resource type="PackedScene" uid="uid://cphvrl18ii4lw" path="res://scenes/player.tscn" id="3_6jsm6"]
+[ext_resource type="PackedScene" uid="uid://clgeyq06suaox" path="res://scenes/music.tscn" id="4_lkvp0"]
+[ext_resource type="AudioStream" uid="uid://bhytokrc301f3" path="res://assets/SFX/win.mp3" id="5_hsxr0"]
+[ext_resource type="PackedScene" uid="uid://bdilctpgx52r" path="res://scenes/hp_container.tscn" id="5_qirv7"]
+[ext_resource type="PackedScene" uid="uid://dfnhfl8evotso" path="res://scenes/10_seconds.tscn" id="6_30s7j"]
+[ext_resource type="PackedScene" uid="uid://bqgw6b12r2olb" path="res://scenes/coin.tscn" id="7_6018h"]
+[ext_resource type="PackedScene" uid="uid://c1mxkfutqoqjy" path="res://scenes/double_jump.tscn" id="13_08fpy"]
+
+[node name="congratulations" type="Node2D"]
+script = ExtResource("1_tei8m")
+
+[node name="TileMap2" type="TileMap" parent="."]
+position = Vector2(2, 0)
+tile_set = ExtResource("2_5xxh1")
+format = 2
+layer_0/name = "FloorCeiling"
+layer_0/z_index = 3
+layer_0/tile_data = PackedInt32Array(65527, 196608, 5, 65528, 131072, 1, 65529, 131072, 1, 65530, 131072, 1, 65531, 131072, 1, 65532, 131072, 1, 65533, 131072, 1, 65534, 131072, 1, 65535, 131072, 1, 0, 131072, 1, 1, 131072, 1, 2, 131072, 1, 3, 131072, 1, 4, 131072, 1, 5, 131072, 1, 6, 131072, 1, 7, 131072, 1, 8, 131072, 1, 9, 131072, 1, 10, 131072, 1, 11, 131072, 1, 12, 131072, 1, 13, 131072, 1, 14, 131072, 1, 15, 131072, 1, 16, 131072, 1, 17, 131072, 1, 18, 131072, 1, 19, 131072, 1, 20, 131072, 1, 21, 131072, 1, 22, 131072, 1, 23, 131072, 1, 24, 131072, 1, 25, 131072, 1, 26, 131072, 1, 27, 131072, 1, 28, 131072, 1, 29, 65536, 5, -9, 196608, 2, -65545, 196608, 2, -131081, 196608, 2, -196617, 196608, 2, -262153, 196608, 2, -327689, 196608, 2, -393225, 196608, 2, -458761, 196608, 2, -524297, 196608, 7, -589795, 65536, 7, -524259, 65536, 2, -458723, 65536, 2, -393187, 65536, 2, -327651, 65536, 2, -262115, 65536, 2, -196579, 65536, 2, -131043, 65536, 2, -65507, 65536, 2, -524296, 131072, 3, -524295, 131072, 3, -524294, 131072, 3, -524293, 131072, 3, -524292, 131072, 3, -524291, 131072, 3, -524290, 131072, 3, -524289, 131072, 3, -589824, 131072, 3, -589823, 131072, 3, -589822, 131072, 3, -589821, 131072, 3, -589820, 131072, 3, -589819, 131072, 3, -589818, 131072, 3, -589817, 131072, 3, -589816, 131072, 3, -589815, 131072, 3, -589814, 131072, 3, -589813, 131072, 3, -589812, 131072, 3, -589811, 131072, 3, -589810, 131072, 3, -589809, 131072, 3, -589808, 131072, 3, -589807, 131072, 3, -589806, 131072, 3, -589805, 131072, 3, -589804, 131072, 3, -589803, 131072, 3, -589802, 131072, 3, -589801, 131072, 3, -589800, 131072, 3, -589799, 131072, 3, -589798, 131072, 3, -589797, 131072, 3, -589796, 131072, 3, -65536, 655360, 10, -131068, 655360, 10, -65532, 655360, 10, -65528, 655360, 10, -131064, 655360, 10, -196600, 655360, 10, -262132, 655360, 10, -196596, 655360, 10, -131060, 655360, 10, -65524, 655360, 10, -196592, 655360, 10, -131056, 655360, 10, -65520, 655360, 10, -131052, 655360, 10, -65516, 655360, 10, -65512, 655360, 10)
+layer_1/name = "Dark"
+layer_1/z_index = -1
+layer_2/name = "Colectable"
+layer_2/z_index = 2
+
+[node name="Player" parent="." instance=ExtResource("3_6jsm6")]
+position = Vector2(-5, -9)
+
+[node name="Music" parent="Player" instance=ExtResource("4_lkvp0")]
+position = Vector2(1, 1)
+stream = ExtResource("5_hsxr0")
+bus = &"Master"
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="HP_Container" parent="CanvasLayer" instance=ExtResource("5_qirv7")]
+auto_translate_mode = 2
+offset_left = 4.0
+offset_top = 3.0
+offset_right = 60.0
+offset_bottom = 19.0
+localize_numeral_system = false
+
+[node name="10cent" parent="CanvasLayer" instance=ExtResource("6_30s7j")]
+
+[node name="Coins" type="Node" parent="."]
+
+[node name="Coin" parent="Coins" instance=ExtResource("7_6018h")]
+position = Vector2(206, -108)
+
+[node name="Coin2" parent="Coins" instance=ExtResource("7_6018h")]
+position = Vector2(86, -55)
+
+[node name="Coin3" parent="Coins" instance=ExtResource("7_6018h")]
+z_index = 1
+position = Vector2(-49, -19)
+
+[node name="Coin4" parent="Coins" instance=ExtResource("7_6018h")]
+position = Vector2(166, -92)
+
+[node name="Coin5" parent="Coins" instance=ExtResource("7_6018h")]
+position = Vector2(429, 3)
+
+[node name="Coin6" parent="Coins" instance=ExtResource("7_6018h")]
+position = Vector2(9, -45)
+
+[node name="Coin7" parent="Coins" instance=ExtResource("7_6018h")]
+position = Vector2(270, -88)
+
+[node name="Coin8" parent="Coins" instance=ExtResource("7_6018h")]
+position = Vector2(328, -65)
+
+[node name="Coin9" parent="Coins" instance=ExtResource("7_6018h")]
+position = Vector2(421, -13)
+
+[node name="Coin16" parent="Coins" instance=ExtResource("7_6018h")]
+position = Vector2(458, -125)
+
+[node name="Coin17" parent="Coins" instance=ExtResource("7_6018h")]
+position = Vector2(458, -68)
+
+[node name="Coin18" parent="Coins" instance=ExtResource("7_6018h")]
+position = Vector2(-119, -13)
+
+[node name="Coin19" parent="Coins" instance=ExtResource("7_6018h")]
+position = Vector2(-89, -15)
+
+[node name="Coin20" parent="Coins" instance=ExtResource("7_6018h")]
+position = Vector2(-120, -127)
+
+[node name="Coin21" parent="Coins" instance=ExtResource("7_6018h")]
+position = Vector2(-96, -82)
+
+[node name="Coin12" parent="Coins" instance=ExtResource("7_6018h")]
+position = Vector2(431, -13)
+
+[node name="Coin13" parent="Coins" instance=ExtResource("7_6018h")]
+position = Vector2(441, -13)
+
+[node name="Coin14" parent="Coins" instance=ExtResource("7_6018h")]
+position = Vector2(430, -23)
+
+[node name="Coin15" parent="Coins" instance=ExtResource("7_6018h")]
+position = Vector2(-32, -45)
+
+[node name="Coin10" parent="Coins" instance=ExtResource("7_6018h")]
+position = Vector2(113, -41)
+
+[node name="Coin11" parent="Coins" instance=ExtResource("7_6018h")]
+position = Vector2(390, -48)
+
+[node name="double_jump" parent="." instance=ExtResource("13_08fpy")]
+position = Vector2(35, -23)
+
+[node name="congra_timer" type="Timer" parent="."]
+wait_time = 20.0
+autostart = true
+
+[connection signal="timeout" from="congra_timer" to="." method="_on_congra_timer_timeout"]

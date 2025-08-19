@@ -1,0 +1,164 @@
+[gd_scene load_steps=12 format=3 uid="uid://c1mxkfutqoqjy"]
+
+[ext_resource type="Script" path="res://scripts/double_jump.gd" id="1_in4yo"]
+[ext_resource type="Texture2D" uid="uid://bcf3l05et6eso" path="res://assets/DampDungeons/Animations/Dungeon_ObjectsDungeon.png" id="2_lneak"]
+[ext_resource type="AudioStream" uid="uid://qffsakxeux68" path="res://assets/SFX/jump_alternative.mp3" id="3_yq7xr"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hmd8e"]
+atlas = ExtResource("2_lneak")
+region = Rect2(96, 0, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7kx3h"]
+atlas = ExtResource("2_lneak")
+region = Rect2(112, 0, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_62tgo"]
+atlas = ExtResource("2_lneak")
+region = Rect2(128, 0, 16, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_7tqwk"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hmd8e")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7kx3h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_62tgo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7kx3h")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_wquhx"]
+radius = 8.0
+
+[sub_resource type="Animation" id="Animation_fi4ky"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimatedSprite2D:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CollisionShape2D:disabled")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = false
+tracks/2/path = NodePath("double_jump_audio:playing")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+
+[sub_resource type="Animation" id="Animation_kvu8v"]
+resource_name = "pickup_animation"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimatedSprite2D:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CollisionShape2D:disabled")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("double_jump_audio:playing")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/3/type = "method"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath(".")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"values": []
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_7g2br"]
+_data = {
+"RESET": SubResource("Animation_fi4ky"),
+"pickup_animation": SubResource("Animation_kvu8v")
+}
+
+[node name="double_jump" type="Area2D"]
+collision_mask = 2
+script = ExtResource("1_in4yo")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(4, -14)
+sprite_frames = SubResource("SpriteFrames_7tqwk")
+autoplay = "default"
+frame_progress = 0.994038
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(4, -6)
+shape = SubResource("CircleShape2D_wquhx")
+
+[node name="double_jump_audio" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("3_yq7xr")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+"": SubResource("AnimationLibrary_7g2br")
+}
+
+[node name="another_chance_timer" type="Timer" parent="."]
+wait_time = 5.0
+one_shot = true
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="timeout" from="another_chance_timer" to="." method="_on_another_chance_timer_timeout"]

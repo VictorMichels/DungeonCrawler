@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3 uid="uid://c8scij2rm72ln"]
+
+[ext_resource type="Script" path="res://scripts/chest.gd" id="1_2fnmj"]
+[ext_resource type="AudioStream" uid="uid://c06ucbsyqk8y6" path="res://assets/SFX/door.wav" id="2_wcn7w"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_oebp7"]
+radius = 11.0
+
+[node name="chest" type="Area2D"]
+collision_mask = 2
+script = ExtResource("1_2fnmj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_oebp7")
+
+[node name="door_audio" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("2_wcn7w")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

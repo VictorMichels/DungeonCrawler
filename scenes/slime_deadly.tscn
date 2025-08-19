@@ -1,0 +1,87 @@
+[gd_scene load_steps=10 format=3 uid="uid://djvvcf2o5sjis"]
+
+[ext_resource type="Script" path="res://scripts/slime_deadly.gd" id="1_8n3v8"]
+[ext_resource type="Texture2D" uid="uid://or0de4tx46py" path="res://assets/DampDungeons/Animations/Dungeon_Slimes1.png" id="1_fm14n"]
+[ext_resource type="PackedScene" uid="uid://bro0jp3tvpahs" path="res://scenes/dmg_zone.tscn" id="2_t7njp"]
+[ext_resource type="AudioStream" uid="uid://nx82j8gv6rsn" path="res://assets/SFX/squid(loop).mp3" id="4_mu5ud"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_onjkq"]
+atlas = ExtResource("1_fm14n")
+region = Rect2(216, 160, 24, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d5s6j"]
+atlas = ExtResource("1_fm14n")
+region = Rect2(240, 160, 24, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mpr3r"]
+atlas = ExtResource("1_fm14n")
+region = Rect2(264, 160, 24, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xe8ho"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_onjkq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d5s6j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mpr3r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d5s6j")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_l2d3p"]
+radius = 0.0
+
+[node name="slime_deadly" type="CharacterBody2D"]
+z_index = 5
+script = ExtResource("1_8n3v8")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(12, -15)
+sprite_frames = SubResource("SpriteFrames_xe8ho")
+autoplay = "default"
+frame_progress = 0.837298
+flip_h = true
+
+[node name="dmg_zone" parent="." instance=ExtResource("2_t7njp")]
+position = Vector2(12, -15)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="dmg_zone"]
+position = Vector2(3, 12)
+shape = SubResource("CircleShape2D_l2d3p")
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="dmg_zone"]
+position = Vector2(-5, 8)
+shape = SubResource("CircleShape2D_l2d3p")
+
+[node name="dmg_zone2" parent="." instance=ExtResource("2_t7njp")]
+position = Vector2(12, -15)
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="dmg_zone2"]
+position = Vector2(0, 6)
+shape = SubResource("CircleShape2D_l2d3p")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="dmg_zone2/CollisionShape2D4"]
+position = Vector2(-2, 6)
+shape = SubResource("CircleShape2D_l2d3p")
+
+[node name="dmg_zone3" parent="." instance=ExtResource("2_t7njp")]
+position = Vector2(12, -15)
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="dmg_zone3"]
+position = Vector2(5, 8)
+shape = SubResource("CircleShape2D_l2d3p")
+
+[node name="slime_audio" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("4_mu5ud")
+autoplay = true
+max_distance = 200.0
+attenuation = 0.707104

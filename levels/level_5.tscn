@@ -1,0 +1,81 @@
+[gd_scene load_steps=15 format=3 uid="uid://dwaq5cte1pg6u"]
+
+[ext_resource type="Script" path="res://scripts/level_1.gd" id="1_yexjn"]
+[ext_resource type="TileSet" uid="uid://bvpp1ovj6viig" path="res://levels/dungeon.tres" id="2_5as0o"]
+[ext_resource type="PackedScene" uid="uid://cphvrl18ii4lw" path="res://scenes/player.tscn" id="3_1c0vg"]
+[ext_resource type="PackedScene" uid="uid://clgeyq06suaox" path="res://scenes/music.tscn" id="4_1o2be"]
+[ext_resource type="PackedScene" uid="uid://bdilctpgx52r" path="res://scenes/hp_container.tscn" id="5_ktejb"]
+[ext_resource type="PackedScene" uid="uid://dfnhfl8evotso" path="res://scenes/10_seconds.tscn" id="6_jufsn"]
+[ext_resource type="PackedScene" uid="uid://bqgw6b12r2olb" path="res://scenes/coin.tscn" id="7_e5jei"]
+[ext_resource type="PackedScene" uid="uid://kibcqqehvqbb" path="res://scenes/ladder.tscn" id="8_6vecy"]
+[ext_resource type="PackedScene" uid="uid://c726emjup5akm" path="res://scenes/key.tscn" id="9_ymsrw"]
+[ext_resource type="PackedScene" uid="uid://cpio771da8tio" path="res://scenes/slime_horizontal.tscn" id="10_goshj"]
+[ext_resource type="PackedScene" uid="uid://c8scij2rm72ln" path="res://scenes/chest.tscn" id="11_tn8aw"]
+[ext_resource type="PackedScene" uid="uid://b3f84an8li1tp" path="res://levels/level_6.tscn" id="12_o0fse"]
+[ext_resource type="PackedScene" uid="uid://c1mxkfutqoqjy" path="res://scenes/double_jump.tscn" id="13_u4t0x"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ea4i5"]
+size = Vector2(16, 59)
+
+[node name="Level 1" type="Node2D"]
+script = ExtResource("1_yexjn")
+
+[node name="TileMap2" type="TileMap" parent="."]
+position = Vector2(2, 0)
+tile_set = ExtResource("2_5as0o")
+format = 2
+layer_0/name = "FloorCeiling"
+layer_0/z_index = 3
+layer_0/tile_data = PackedInt32Array(65528, 131072, 1, 65529, 131072, 1, 65531, 131072, 1, 65530, 131072, 1, 65533, 131072, 1, 65532, 131072, 1, 0, 131072, 1, 65535, 131072, 1, 65534, 131072, 1, 3, 131072, 1, 2, 131072, 1, 1, 131072, 1, 6, 131072, 1, 5, 131072, 1, 4, 131072, 1, 9, 131072, 1, 8, 131072, 1, 7, 131072, 1, 12, 131072, 1, 11, 131072, 1, 10, 131072, 1, 16, 131072, 1, 15, 131072, 1, 14, 131072, 1, 13, 131072, 1, 20, 131072, 1, 19, 131072, 1, 18, 131072, 1, 17, 131072, 1, 23, 131072, 1, 22, 131072, 1, 21, 131072, 1, 24, 131072, 1, 25, 131072, 1, 26, 131072, 1, 27, 131072, 1, 28, 131072, 1, 29, 65536, 5, 65527, 196608, 5)
+layer_1/name = "Dark"
+layer_1/z_index = -1
+layer_2/name = "Colectable"
+layer_2/z_index = 2
+
+[node name="Player" parent="." instance=ExtResource("3_1c0vg")]
+position = Vector2(-5, -9)
+
+[node name="Music" parent="Player" instance=ExtResource("4_1o2be")]
+position = Vector2(1, 1)
+bus = &"Master"
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="HP_Container" parent="CanvasLayer" instance=ExtResource("5_ktejb")]
+auto_translate_mode = 2
+offset_left = 4.0
+offset_top = 3.0
+offset_right = 60.0
+offset_bottom = 19.0
+localize_numeral_system = false
+
+[node name="10cent" parent="CanvasLayer" instance=ExtResource("6_jufsn")]
+
+[node name="Coins" type="Node" parent="."]
+
+[node name="Coin" parent="Coins" instance=ExtResource("7_e5jei")]
+position = Vector2(206, -108)
+
+[node name="ladders" type="Node" parent="."]
+
+[node name="ladder" parent="ladders" instance=ExtResource("8_6vecy")]
+position = Vector2(-40, -8)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ladders/ladder"]
+position = Vector2(434, -38.5)
+shape = SubResource("RectangleShape2D_ea4i5")
+
+[node name="key" parent="." instance=ExtResource("9_ymsrw")]
+position = Vector2(230, -96)
+
+[node name="slimes" type="Node" parent="."]
+
+[node name="slime_horizontal3" parent="slimes" instance=ExtResource("10_goshj")]
+position = Vector2(178, 0)
+
+[node name="chest" parent="." instance=ExtResource("11_tn8aw")]
+position = Vector2(-103, -9)
+target_lvl = ExtResource("12_o0fse")
+
+[node name="double_jump" parent="." instance=ExtResource("13_u4t0x")]
+position = Vector2(35, -23)

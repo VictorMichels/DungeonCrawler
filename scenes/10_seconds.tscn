@@ -1,0 +1,25 @@
+[gd_scene load_steps=3 format=3 uid="uid://dfnhfl8evotso"]
+
+[ext_resource type="Script" path="res://scripts/10cent.gd" id="1_phabv"]
+[ext_resource type="AudioStream" uid="uid://efm51vti67eq" path="res://assets/SFX/hescoming.mp3" id="2_ftbrq"]
+
+[node name="10cent" type="Node"]
+script = ExtResource("1_phabv")
+
+[node name="timer_to_death" type="Timer" parent="."]
+wait_time = 10.0
+one_shot = true
+
+[node name="Label" type="Label" parent="."]
+offset_left = 1.0
+offset_top = 15.0
+offset_right = 239.0
+offset_bottom = 38.0
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+horizontal_alignment = 1
+
+[node name="ten_seconds_audio" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("2_ftbrq")
+attenuation = 0.01
+
+[connection signal="timeout" from="timer_to_death" to="." method="_on_timer_to_death_timeout"]

@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://clgeyq06suaox"]
+
+[ext_resource type="AudioStream" uid="uid://ctp3w5xspaffq" path="res://assets/SFX/Dungeon-Crawler.mp3" id="1_avmxp"]
+
+[node name="Music" type="AudioStreamPlayer2D"]
+stream = ExtResource("1_avmxp")
+autoplay = true
+bus = &"Music"

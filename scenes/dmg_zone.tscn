@@ -1,0 +1,31 @@
+[gd_scene load_steps=5 format=3 uid="uid://bro0jp3tvpahs"]
+
+[ext_resource type="Script" path="res://scripts/dmg_zone.gd" id="1_1j21k"]
+[ext_resource type="AudioStream" uid="uid://ct0l7r7bvu4ry" path="res://assets/SFX/hurt.mp3" id="2_he7fc"]
+[ext_resource type="AudioStream" uid="uid://ddynjjmufwebd" path="res://assets/SFX/death.mp3" id="3_0hhf6"]
+[ext_resource type="AudioStream" uid="uid://d2y8mdwwx6vwb" path="res://assets/SFX/death(rare).mp3" id="4_svtel"]
+
+[node name="dmg_zone" type="Area2D"]
+collision_mask = 2
+script = ExtResource("1_1j21k")
+
+[node name="death_timer" type="Timer" parent="."]
+wait_time = 0.5
+one_shot = true
+
+[node name="hurt_timer" type="Timer" parent="."]
+wait_time = 0.5
+
+[node name="hurt_audio" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("2_he7fc")
+
+[node name="death_audio" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("3_0hhf6")
+
+[node name="hurt_rare_audio" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("4_svtel")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="timeout" from="death_timer" to="." method="_on_death_timer_timeout"]
+[connection signal="timeout" from="death_timer" to="." method="_on_timer_timeout"]
+[connection signal="timeout" from="hurt_timer" to="." method="_on_hurt_timer_timeout"]

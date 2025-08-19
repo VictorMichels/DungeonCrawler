@@ -1,0 +1,64 @@
+[gd_scene load_steps=4 format=3 uid="uid://bb6ufs8b8658m"]
+
+[ext_resource type="FontFile" uid="uid://2xxvryb46n3p" path="res://assets/brackeys_platformer_assets/fonts/PixelOperator8.ttf" id="1_akok7"]
+[ext_resource type="Script" path="res://scripts/credits.gd" id="1_fh21x"]
+[ext_resource type="AudioStream" uid="uid://rbt1kpd7viwa" path="res://assets/SFX/Stream Loops 2024-05-08.ogg" id="3_sm5b2"]
+
+[node name="credits" type="Node"]
+script = ExtResource("1_fh21x")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.168678, 0.0183625, 0.202207, 1)
+
+[node name="Label" type="Label" parent="."]
+offset_right = 40.0
+offset_bottom = 23.0
+theme_override_fonts/font = ExtResource("1_akok7")
+theme_override_font_sizes/font_size = 6
+text = "
+
+CREDITS
+
+
+LICENSE for all assets:
+Creative Commons Zero (CC0)
+
+FONTS 
+
+PixelOperator8 by Jayvee Enaguas(HarvettFox96)
+
+SPRITES
+
+SLIMES: Damp Dungeon by Arex_V
+CHARACTERS: Tiny RPG Character Asset Pack by Zerie
+
+TILES
+
+DUNGEON TILE SET by David G.
+
+MUSIC
+
+Abstraction Stream Loops by Tallbeard Studios
+
+SOUND EFFECTS
+
+jsfxr by chr15m
+Drowning - Pixabay by u_wvnu3n54ub
+
+PROGRAMMING
+
+Victor Michels"
+
+[node name="scrolling_timer" type="Timer" parent="."]
+wait_time = 30.0
+
+[node name="credits_audio" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("3_sm5b2")
+autoplay = true
+
+[connection signal="timeout" from="scrolling_timer" to="." method="_on_scrolling_timer_timeout"]

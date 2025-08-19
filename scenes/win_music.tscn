@@ -1,0 +1,14 @@
+[gd_scene load_steps=4 format=3 uid="uid://7ygeq12cnk6g"]
+
+[ext_resource type="Script" path="res://scripts/win_music.gd" id="1_tbg5b"]
+[ext_resource type="AudioStream" uid="uid://bhytokrc301f3" path="res://assets/SFX/win.mp3" id="2_a7rae"]
+[ext_resource type="AudioStream" uid="uid://djut5lhihrap8" path="res://assets/SFX/win(rare).mp3" id="3_s3r1c"]
+
+[node name="win_music" type="Node"]
+script = ExtResource("1_tbg5b")
+
+[node name="win_audio" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("2_a7rae")
+
+[node name="win_rare_audio" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("3_s3r1c")

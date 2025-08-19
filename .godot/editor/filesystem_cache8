@@ -1,0 +1,290 @@
+fc8a56933c4b1c8d796fdb8f7a9f9475
+::res://::1739212241
+icon.svg::CompressedTexture2D::8064080443561411999::1718474705::1718474710::1::::<><>::
+::res://assets/::1719388062
+::res://assets/brackeys_platformer_assets/::1718475082
+LICENSE & CREDITS.txt::TextFile::-1::1718475082::0::1::::<><>::
+::res://assets/brackeys_platformer_assets/fonts/::1718475083
+PixelOperator8-Bold.ttf::FontFile::4227763696939937905::1718475082::1718475083::1::::<><>::
+PixelOperator8.ttf::FontFile::1944014389133562723::1718475082::1718475083::1::::<><>::
+::res://assets/brackeys_platformer_assets/music/::1718475083
+time_for_adventure.mp3::AudioStreamMP3::8163114817977103206::1718475082::1718475083::1::::<><>::
+::res://assets/brackeys_platformer_assets/sounds/::1718475084
+coin.wav::AudioStreamWAV::136154040164851708::1718475082::1718475084::1::::<><>::
+explosion.wav::AudioStreamWAV::4144359551910088607::1718475082::1718475084::1::::<><>::
+hurt.wav::AudioStreamWAV::4007214713311165227::1718475082::1718475084::1::::<><>::
+jump.wav::AudioStreamWAV::2660914309837171372::1718475082::1718475084::1::::<><>::
+power_up.wav::AudioStreamWAV::1608781054387412187::1718475082::1718475084::1::::<><>::
+tap.wav::AudioStreamWAV::2722753088963010071::1718475082::1718475084::1::::<><>::
+::res://assets/brackeys_platformer_assets/sprites/::1718475084
+coin.png::CompressedTexture2D::3860615633255916615::1718475082::1718475084::1::::<><>::
+fruit.png::CompressedTexture2D::878746744260772545::1718475082::1718475084::1::::<><>::
+knight.png::CompressedTexture2D::4300076853892234743::1718475082::1718475084::1::::<><>::
+platforms.png::CompressedTexture2D::1463492080153249542::1718475082::1718475084::1::::<><>::
+slime_green.png::CompressedTexture2D::1466364221772605864::1718475082::1718475084::1::::<><>::
+slime_purple.png::CompressedTexture2D::3861648611437312038::1718475082::1718475084::1::::<><>::
+world_tileset.png::CompressedTexture2D::8248402341892986756::1718475082::1718475084::1::::<><>::
+::res://assets/DampDungeons/::1718475082
+License.txt::TextFile::-1::1718475082::0::1::::<><>::
+::res://assets/DampDungeons/Animations/::1718475084
+Dungeon_HeroMan1.png::CompressedTexture2D::1187519051105796774::1718475082::1718475084::1::::<><>::
+Dungeon_HeroManSword1.png::CompressedTexture2D::803387883478548185::1718475082::1718475084::1::::<><>::
+Dungeon_Minecart.png::CompressedTexture2D::1664950173412412296::1718475082::1718475084::1::::<><>::
+Dungeon_Monsters1.png::CompressedTexture2D::711426094459738010::1718475082::1718475084::1::::<><>::
+Dungeon_Monsters2.png::CompressedTexture2D::6520692690121571259::1718475082::1718475084::1::::<><>::
+Dungeon_MushroomMan.png::CompressedTexture2D::2495631354413382233::1718475082::1718475084::1::::<><>::
+Dungeon_ObjectBigdoor.png::CompressedTexture2D::3445276075101712990::1718475082::1718475084::1::::<><>::
+Dungeon_ObjectsBig.png::CompressedTexture2D::4953797189997034916::1718475082::1718475084::1::::<><>::
+Dungeon_ObjectsDoorUp.png::CompressedTexture2D::2803631609559028824::1718475082::1718475084::1::::<><>::
+Dungeon_ObjectsDungeon.png::CompressedTexture2D::2538841338906121386::1718475082::1718475084::1::::<><>::
+Dungeon_Slimes1.png::CompressedTexture2D::1019261770740259466::1718475082::1718475084::1::::<><>::
+::res://assets/DampDungeons/Tiles/::1718475084
+DungeonDecorations.png::CompressedTexture2D::4780978317578352593::1718475082::1718475084::1::::<><>::
+Dungeon_Autotiles.png::CompressedTexture2D::6789440554317216303::1718475082::1718475084::1::::<><>::
+Dungeon_WallsAndFloors.png::CompressedTexture2D::139031393304171630::1718475082::1718475084::1::::<><>::
+Dungeon_WaterAnimation.png::CompressedTexture2D::5379772722494171845::1718475082::1718475084::1::::<><>::
+::res://assets/Dungeon Tile Set/::1718475084
+Dungeon Tile Set.png::CompressedTexture2D::6795478977036037949::1718475082::1718475084::1::::<><>::
+::res://assets/free_rotating_key_frakassets/::1719014716
+key_32x32_24f.png::CompressedTexture2D::8081084048454638497::1684007070::1719014716::1::::<><>::
+::res://assets/Pixel Crawler - FREE - 1.8/::1718475083
+Terms.txt::TextFile::-1::1718475083::0::1::::<><>::
+::res://assets/Pixel Crawler - FREE - 1.8/Enemy/::1718475083
+::res://assets/Pixel Crawler - FREE - 1.8/Enemy/Orc Crew/::1718475083
+::res://assets/Pixel Crawler - FREE - 1.8/Enemy/Orc Crew/Orc/::1718475083
+::res://assets/Pixel Crawler - FREE - 1.8/Enemy/Orc Crew/Orc/Death/::1718475084
+Death-Sheet.png::CompressedTexture2D::6037435804913398272::1718475083::1718475084::1::::<><>::
+::res://assets/Pixel Crawler - FREE - 1.8/Enemy/Orc Crew/Orc/Idle/::1718475084
+Idle-Sheet.png::CompressedTexture2D::5535111363731386108::1718475083::1718475084::1::::<><>::
+::res://assets/Pixel Crawler - FREE - 1.8/Enemy/Orc Crew/Orc/Run/::1718475084
+Run-Sheet.png::CompressedTexture2D::5365638863588417277::1718475083::1718475084::1::::<><>::
+::res://assets/Pixel Crawler - FREE - 1.8/Enemy/Orc Crew/Orc - Rogue/::1718475083
+::res://assets/Pixel Crawler - FREE - 1.8/Enemy/Orc Crew/Orc - Rogue/Death/::1718475084
+Death-Sheet.png::CompressedTexture2D::8195821485355048495::1718475083::1718475084::1::::<><>::
+::res://assets/Pixel Crawler - FREE - 1.8/Enemy/Orc Crew/Orc - Rogue/Idle/::1718475084
+Idle-Sheet.png::CompressedTexture2D::656442092095908381::1718475083::1718475084::1::::<><>::
+::res://assets/Pixel Crawler - FREE - 1.8/Enemy/Orc Crew/Orc - Rogue/Run/::1718475084
+Run-Sheet.png::CompressedTexture2D::4644179761405057361::1718475083::1718475084::1::::<><>::
+::res://assets/Pixel Crawler - FREE - 1.8/Enemy/Orc Crew/Orc - Shaman/::1718475083
+::res://assets/Pixel Crawler - FREE - 1.8/Enemy/Orc Crew/Orc - Shaman/Death/::1718475084
+Death-Sheet.png::CompressedTexture2D::6041928942302731286::1718475083::1718475084::1::::<><>::
+::res://assets/Pixel Crawler - FREE - 1.8/Enemy/Orc Crew/Orc - Shaman/Idle/::1718475084
+Idle-Sheet.png::CompressedTexture2D::996636743478419626::1718475083::1718475084::1::::<><>::
+::res://assets/Pixel Crawler - FREE - 1.8/Enemy/Orc Crew/Orc - Shaman/Run/::1718475084
+Run-Sheet.png::CompressedTexture2D::1043128233369010704::1718475083::1718475084::1::::<><>::
+::res://assets/Pixel Crawler - FREE - 1.8/Enemy/Orc Crew/Orc - Warrior/::1718475083
+::res://assets/Pixel Crawler - FREE - 1.8/Enemy/Orc Crew/Orc - Warrior/Death/::1718475084
+Death-Sheet.png::CompressedTexture2D::3958516137866692188::1718475083::1718475084::1::::<><>::
+::res://assets/Pixel Crawler - FREE - 1.8/Enemy/Orc Crew/Orc - Warrior/Idle/::1718475084
+Idle-Sheet.png::CompressedTexture2D::221431507888810819::1718475083::1718475084::1::::<><>::
+::res://assets/Pixel Crawler - FREE - 1.8/Enemy/Orc Crew/Orc - Warrior/Run/::1718475084
+Run-Sheet.png::CompressedTexture2D::540855710323512267::1718475083::1718475084::1::::<><>::
+::res://assets/Pixel Crawler - FREE - 1.8/Enemy/Skeleton Crew/::1718475083
+::res://assets/Pixel Crawler - FREE - 1.8/Enemy/Skeleton Crew/Skeleton - Base/::1718475083
+::res://assets/Pixel Crawler - FREE - 1.8/Enemy/Skeleton Crew/Skeleton - Base/Death/::1718475084
+Death-Sheet.png::CompressedTexture2D::3495961464492288172::1718475083::1718475084::1::::<><>::
+::res://assets/Pixel Crawler - FREE - 1.8/Enemy/Skeleton Crew/Skeleton - Base/Idle/::1718475084
+Idle-Sheet.png::CompressedTexture2D::7962336687340085866::1718475083::1718475084::1::::<><>::
+::res://assets/Pixel Crawler - FREE - 1.8/Enemy/Skeleton Crew/Skeleton - Base/Run/::1718475084
+Run-Sheet.png::CompressedTexture2D::7453600809703123736::1718475083::1718475084::1::::<><>::
+::res://assets/Pixel Crawler - FREE - 1.8/Enemy/Skeleton Crew/Skeleton - Mage/::1718475083
+::res://assets/Pixel Crawler - FREE - 1.8/Enemy/Skeleton Crew/Skeleton - Mage/Death/::1718475084
+Death-Sheet.png::CompressedTexture2D::7386370763818102752::1718475083::1718475084::1::::<><>::
+::res://assets/Pixel Crawler - FREE - 1.8/Enemy/Skeleton Crew/Skeleton - Mage/Idle/::1718475084
+Idle-Sheet.png::CompressedTexture2D::6361743937116113726::1718475083::1718475084::1::::<><>::
+::res://assets/Pixel Crawler - FREE - 1.8/Enemy/Skeleton Crew/Skeleton - Mage/Run/::1718475084
+Run-Sheet.png::CompressedTexture2D::5054428702993780933::1718475083::1718475084::1::::<><>::
+::res://assets/Pixel Crawler - FREE - 1.8/Enemy/Skeleton Crew/Skeleton - Rogue/::1718475083
+::res://assets/Pixel Crawler - FREE - 1.8/Enemy/Skeleton Crew/Skeleton - Rogue/Death/::1718475084
+Death-Sheet.png::CompressedTexture2D::7285670294075871075::1718475083::1718475084::1::::<><>::
+::res://assets/Pixel Crawler - FREE - 1.8/Enemy/Skeleton Crew/Skeleton - Rogue/Idle/::1718475084
+Idle-Sheet.png::CompressedTexture2D::2612599280400077245::1718475083::1718475084::1::::<><>::
+::res://assets/Pixel Crawler - FREE - 1.8/Enemy/Skeleton Crew/Skeleton - Rogue/Run/::1718475084
+Run-Sheet.png::CompressedTexture2D::8344748175153014168::1718475083::1718475084::1::::<><>::
+::res://assets/Pixel Crawler - FREE - 1.8/Enemy/Skeleton Crew/Skeleton - Warrior/::1718475083
+::res://assets/Pixel Crawler - FREE - 1.8/Enemy/Skeleton Crew/Skeleton - Warrior/Death/::1718475084
+Death-Sheet.png::CompressedTexture2D::7408163197943841708::1718475083::1718475084::1::::<><>::
+::res://assets/Pixel Crawler - FREE - 1.8/Enemy/Skeleton Crew/Skeleton - Warrior/Idle/::1718475084
+Idle-Sheet.png::CompressedTexture2D::5071165274692240775::1718475083::1718475084::1::::<><>::
+::res://assets/Pixel Crawler - FREE - 1.8/Enemy/Skeleton Crew/Skeleton - Warrior/Run/::1718475084
+Run-Sheet.png::CompressedTexture2D::6818353571766438428::1718475083::1718475084::1::::<><>::
+::res://assets/Pixel Crawler - FREE - 1.8/Environment/::1718475083
+::res://assets/Pixel Crawler - FREE - 1.8/Environment/Dungeon Prison/::1718475083
+::res://assets/Pixel Crawler - FREE - 1.8/Environment/Dungeon Prison/Assets/::1718475084
+Props.png::CompressedTexture2D::1686634553297085703::1718475083::1718475084::1::::<><>::
+Tiles.png::CompressedTexture2D::1678200199576282131::1718475083::1718475084::1::::<><>::
+::res://assets/Pixel Crawler - FREE - 1.8/Environment/Green Woods/::1718475083
+::res://assets/Pixel Crawler - FREE - 1.8/Environment/Green Woods/Assets/::1718475084
+Props.png::CompressedTexture2D::4992576070289604584::1718475083::1718475084::1::::<><>::
+Tiles.png::CompressedTexture2D::5547477063915055860::1718475083::1718475084::1::::<><>::
+Trees.png::CompressedTexture2D::4310924675244778717::1718475083::1718475084::1::::<><>::
+::res://assets/Pixel Crawler - FREE - 1.8/Heroes/::1718475083
+::res://assets/Pixel Crawler - FREE - 1.8/Heroes/Knight/::1718475083
+::res://assets/Pixel Crawler - FREE - 1.8/Heroes/Knight/Death/::1718475084
+Death-Sheet.png::CompressedTexture2D::8889019120666429046::1718475083::1718475084::1::::<><>::
+::res://assets/Pixel Crawler - FREE - 1.8/Heroes/Knight/Idle/::1718475084
+Idle-Sheet.png::CompressedTexture2D::3641142226096709355::1718475083::1718475084::1::::<><>::
+::res://assets/Pixel Crawler - FREE - 1.8/Heroes/Knight/Run/::1718475084
+Run-Sheet.png::CompressedTexture2D::1829463303564247714::1718475083::1718475084::1::::<><>::
+::res://assets/Pixel Crawler - FREE - 1.8/Heroes/Rogue/::1718475083
+::res://assets/Pixel Crawler - FREE - 1.8/Heroes/Rogue/Death/::1718475084
+Death-Sheet.png::CompressedTexture2D::8631163673829401735::1718475083::1718475084::1::::<><>::
+::res://assets/Pixel Crawler - FREE - 1.8/Heroes/Rogue/Idle/::1718475084
+Idle-Sheet.png::CompressedTexture2D::5574600892811653685::1718475083::1718475084::1::::<><>::
+::res://assets/Pixel Crawler - FREE - 1.8/Heroes/Rogue/Run/::1718475084
+Run-Sheet.png::CompressedTexture2D::7930081524255411880::1718475083::1718475084::1::::<><>::
+::res://assets/Pixel Crawler - FREE - 1.8/Heroes/Wizzard/::1718475083
+::res://assets/Pixel Crawler - FREE - 1.8/Heroes/Wizzard/Death/::1718475084
+Death-Sheet.png::CompressedTexture2D::8482678569773106890::1718475083::1718475084::1::::<><>::
+::res://assets/Pixel Crawler - FREE - 1.8/Heroes/Wizzard/Idle/::1718475084
+Idle-Sheet.png::CompressedTexture2D::6729659390617076878::1718475083::1718475084::1::::<><>::
+::res://assets/Pixel Crawler - FREE - 1.8/Heroes/Wizzard/Run/::1718475084
+Run-Sheet.png::CompressedTexture2D::1141044932870089400::1718475083::1718475084::1::::<><>::
+::res://assets/Pixel Crawler - FREE - 1.8/Weapons/::1718475083
+::res://assets/Pixel Crawler - FREE - 1.8/Weapons/Bone/::1718475084
+Bone.png::CompressedTexture2D::6587268808743666372::1718475083::1718475084::1::::<><>::
+::res://assets/Pixel Crawler - FREE - 1.8/Weapons/Hands/::1718475084
+Hands.png::CompressedTexture2D::3194455689716165679::1718475083::1718475084::1::::<><>::
+::res://assets/Pixel Crawler - FREE - 1.8/Weapons/Wood/::1718475084
+Wood.png::CompressedTexture2D::2256503251002290239::1718475083::1718475084::1::::<><>::
+::res://assets/SFX/::1719518034
+arrow2.png::CompressedTexture2D::4804010346318372374::1719517646::1719517646::1::::<><>::
+arrow.png::CompressedTexture2D::4025771853360694804::1719517582::1719517590::1::::<><>::
+coin.mp3::AudioStreamMP3::6644167832908116583::1718475083::1718764320::1::::<><>::
+Cool Text.png::CompressedTexture2D::465622538566494064::1719388057::1719388061::1::::<><>::
+death(rare).mp3::AudioStreamMP3::9105931178279070313::1719004731::1719005094::1::::<><>::
+death.mp3::AudioStreamMP3::7420179533306006837::1718762079::1718764320::1::::<><>::
+door.wav::AudioStreamWAV::6592776161598097059::1718475083::1718764320::1::::<><>::
+Dungeon-Crawler.mp3::AudioStreamMP3::6139136038151977278::1718487939::1718764320::1::::<><>::
+effect2.wav::AudioStreamWAV::7787583641981808580::1718475083::1718764320::1::::<><>::
+ghost-whispers.mp3::AudioStreamMP3::8033457124843391028::1719283371::1719283371::1::::<><>::
+heal.mp3::AudioStreamMP3::7474734751428034605::1718762786::1718764320::1::::<><>::
+heartass4.png::CompressedTexture2D::3595629869365785858::1719263707::1719263708::1::::<><>::
+hescoming.mp3::AudioStreamMP3::291860839975988656::1719383038::1719388062::1::::<><>::
+hurt.mp3::AudioStreamMP3::6158764815090712030::1718761217::1718764320::1::::<><>::
+jump.mp3::AudioStreamMP3::4186984309399405213::1718747612::1718764320::1::::<><>::
+jump_alternative.mp3::AudioStreamMP3::1133679132732155483::1719378432::1719378457::1::::<><>::
+key.mp3::AudioStreamMP3::6962927391676646131::1719015437::1719016725::1::::<><>::
+left1.png::CompressedTexture2D::4496639846976327678::1719518027::1719518028::1::::<><>::
+left2.png::CompressedTexture2D::2714308717819533670::1719518020::1719518008::1::::<><>::
+lever.wav::AudioStreamWAV::6132835111335475790::1718475083::1718764320::1::::<><>::
+mega_jump.mp3::AudioStreamMP3::4288369439255057725::1718764407::1718764408::1::::<><>::
+path.png::CompressedTexture2D::5485481554510924200::1719505623::1719506743::1::::<><>::
+sidespring.png::CompressedTexture2D::6794891416601838753::1719021126::1719021128::1::::<><>::
+spring2.png::CompressedTexture2D::3029233702354829722::1719020272::1719020272::1::::<><>::
+spring.mp3::AudioStreamMP3::609851230675378887::1719259826::1719259829::1::::<><>::
+squid(loop).mp3::AudioStreamMP3::961988056825132669::1719293185::1719293221::1::::<><>::
+Stream Loops 2024-03-30_01_L02.ogg::AudioStreamOggVorbis::4476767650476164446::1719389741::1719389771::1::::<><>::
+Stream Loops 2024-05-08.ogg::AudioStreamOggVorbis::1196475321690172500::1719429112::1719429112::1::::<><>::
+tile_screen2.png::CompressedTexture2D::6744690764384949341::1719389115::1719389115::1::::<><>::
+tile_screen.png::CompressedTexture2D::9168614703533498125::1719388650::1719388650::1::::<><>::
+up1.png::CompressedTexture2D::5061301709417611844::1719518034::1719518034::1::::<><>::
+up2.png::CompressedTexture2D::5773060977414084469::1719518032::1719518032::1::::<><>::
+win(rare).mp3::AudioStreamMP3::7833456984526488791::1719004325::1719005094::1::::<><>::
+win.mp3::AudioStreamMP3::2928466830858471350::1719005070::1719005094::1::::<><>::
+::res://assets/Tiny RPG Character Asset Pack v1.02 -Free Soldier&Orc/::1718475083
+::res://assets/Tiny RPG Character Asset Pack v1.02 -Free Soldier&Orc/Orc/::1718475083
+::res://assets/Tiny RPG Character Asset Pack v1.02 -Free Soldier&Orc/Orc/Orc/::1718475084
+Orc-Attack01.png::CompressedTexture2D::7783035132842758150::1718475083::1718475084::1::::<><>::
+Orc-Attack02.png::CompressedTexture2D::3548697478508159368::1718475083::1718475084::1::::<><>::
+Orc-Death.png::CompressedTexture2D::4356002198921661621::1718475083::1718475084::1::::<><>::
+Orc-Hurt.png::CompressedTexture2D::7319052059507830924::1718475083::1718475084::1::::<><>::
+Orc-Idle.png::CompressedTexture2D::1911297040617638059::1718475083::1718475084::1::::<><>::
+Orc-shadow.png::CompressedTexture2D::6922072032987734750::1718475083::1718475084::1::::<><>::
+Orc-shadow_attack02.png::CompressedTexture2D::6554669528426200772::1718475083::1718475084::1::::<><>::
+Orc-shadow_death.png::CompressedTexture2D::948715517200755051::1718475083::1718475084::1::::<><>::
+Orc-Walk.png::CompressedTexture2D::717054349822879390::1718475083::1718475084::1::::<><>::
+Orc.png::CompressedTexture2D::1627384604669579333::1718475083::1718475084::1::::<><>::
+::res://assets/Tiny RPG Character Asset Pack v1.02 -Free Soldier&Orc/Orc/Orc with shadows/::1718475084
+Orc-Attack01.png::CompressedTexture2D::4315323714406658747::1718475083::1718475084::1::::<><>::
+Orc-Attack02.png::CompressedTexture2D::2522821557497149251::1718475083::1718475084::1::::<><>::
+Orc-Death.png::CompressedTexture2D::6375217375127898633::1718475083::1718475084::1::::<><>::
+Orc-Hurt.png::CompressedTexture2D::6466180820191508874::1718475083::1718475084::1::::<><>::
+Orc-Idle.png::CompressedTexture2D::8556885431251279636::1718475083::1718475084::1::::<><>::
+Orc-Walk.png::CompressedTexture2D::2221078969176463675::1718475083::1718475084::1::::<><>::
+Orc.png::CompressedTexture2D::6896818019734766768::1718475083::1718475084::1::::<><>::
+::res://assets/Tiny RPG Character Asset Pack v1.02 -Free Soldier&Orc/Soldier/::1718475083
+::res://assets/Tiny RPG Character Asset Pack v1.02 -Free Soldier&Orc/Soldier/Soldier/::1718475084
+Soldier-Attack01.png::CompressedTexture2D::1908502441249077907::1718475083::1718475084::1::::<><>::
+Soldier-Attack02.png::CompressedTexture2D::6193959368348427432::1718475083::1718475084::1::::<><>::
+Soldier-Attack03.png::CompressedTexture2D::2863490771685928440::1718475083::1718475084::1::::<><>::
+Soldier-Death.png::CompressedTexture2D::1650704117964266637::1718475083::1718475084::1::::<><>::
+Soldier-Hurt.png::CompressedTexture2D::371676691665759019::1718475083::1718475084::1::::<><>::
+Soldier-Idle.png::CompressedTexture2D::1012391782896207872::1718475083::1718475084::1::::<><>::
+Soldier-Shadow.png::CompressedTexture2D::964590687571451340::1718475083::1718475084::1::::<><>::
+Soldier-Shadow_attack2.png::CompressedTexture2D::31588792445022638::1718475083::1718475084::1::::<><>::
+Soldier-Shadow_death.png::CompressedTexture2D::5831107930238827922::1718475083::1718475084::1::::<><>::
+Soldier-Walk.png::CompressedTexture2D::4112344520349925477::1718475083::1718475084::1::::<><>::
+Soldier.png::CompressedTexture2D::5035953245741320574::1718475083::1718475084::1::::<><>::
+::res://assets/Tiny RPG Character Asset Pack v1.02 -Free Soldier&Orc/Soldier/Soldier with shadows/::1718475084
+Soldier-Attack01.png::CompressedTexture2D::3882499427936753386::1718475083::1718475084::1::::<><>::
+Soldier-Attack02.png::CompressedTexture2D::8810226323136256374::1718475083::1718475084::1::::<><>::
+Soldier-Attack03.png::CompressedTexture2D::4294616570050084501::1718475083::1718475084::1::::<><>::
+Soldier-Death.png::CompressedTexture2D::4162205142954124419::1718475083::1718475084::1::::<><>::
+Soldier-Hurt.png::CompressedTexture2D::2832464164861778759::1718475083::1718475084::1::::<><>::
+Soldier-Idle.png::CompressedTexture2D::7013095915065634592::1718475083::1718475084::1::::<><>::
+Soldier-Walk.png::CompressedTexture2D::7370824768849650412::1718475083::1718475084::1::::<><>::
+Soldier.png::CompressedTexture2D::3603600338992575893::1718475083::1718475084::1::::<><>::
+::res://levels/::1738953185
+congratulations.tscn::PackedScene::3935343277906251558::1738953185::0::1::::<><>::res://scripts/congratulations.gd<>uid://bvpp1ovj6viig::::res://levels/dungeon.tres<>uid://cphvrl18ii4lw::::res://scenes/player.tscn<>uid://clgeyq06suaox::::res://scenes/music.tscn<>uid://bhytokrc301f3::::res://assets/SFX/win.mp3<>uid://bdilctpgx52r::::res://scenes/hp_container.tscn<>uid://dfnhfl8evotso::::res://scenes/10_seconds.tscn<>uid://bqgw6b12r2olb::::res://scenes/coin.tscn<>uid://c1mxkfutqoqjy::::res://scenes/double_jump.tscn
+dungeon.tres::TileSet::3892310020154676910::1738948563::0::1::::<><>::uid://c321stc3ng7jl::::res://assets/Dungeon Tile Set/Dungeon Tile Set.png
+level_1.tscn::PackedScene::4831086706617439653::1719594374::0::1::::<><>::res://scripts/level_1.gd<>uid://cphvrl18ii4lw::::res://scenes/player.tscn<>uid://bvpp1ovj6viig::::res://levels/dungeon.tres<>uid://clgeyq06suaox::::res://scenes/music.tscn<>uid://bdilctpgx52r::::res://scenes/hp_container.tscn<>uid://bqgw6b12r2olb::::res://scenes/coin.tscn<>uid://dfnhfl8evotso::::res://scenes/10_seconds.tscn<>uid://bxmd4yvuyncgy::::res://assets/SFX/arrow.png<>uid://capdl35ucr447::::res://assets/SFX/arrow2.png<>uid://kibcqqehvqbb::::res://scenes/ladder.tscn<>uid://coirqaka1qvpd::::res://assets/SFX/up2.png<>uid://c726emjup5akm::::res://scenes/key.tscn<>uid://cedy5ubmmmqiu::::res://assets/SFX/up1.png<>uid://cpio771da8tio::::res://scenes/slime_horizontal.tscn<>uid://bew3jd3e18v8i::::res://assets/SFX/left2.png<>uid://cewkj8nnn7tbe::::res://levels/level_2.tscn<>uid://c1mxkfutqoqjy::::res://scenes/double_jump.tscn<>uid://c8scij2rm72ln::::res://scenes/chest.tscn<>uid://b5chabrt2j7g1::::res://assets/SFX/left1.png
+level_2.tscn::PackedScene::5099638048562780194::1719594374::0::1::::<><>::res://scripts/level_1.gd<>uid://bvpp1ovj6viig::::res://levels/dungeon.tres<>uid://c8scij2rm72ln::::res://scenes/chest.tscn<>uid://clgeyq06suaox::::res://scenes/music.tscn<>uid://c726emjup5akm::::res://scenes/key.tscn<>uid://cphvrl18ii4lw::::res://scenes/player.tscn<>uid://bdilctpgx52r::::res://scenes/hp_container.tscn<>uid://dfnhfl8evotso::::res://scenes/10_seconds.tscn<>uid://bqgw6b12r2olb::::res://scenes/coin.tscn<>uid://cwh20105dnyvo::::res://scenes/heal.tscn<>uid://kibcqqehvqbb::::res://scenes/ladder.tscn<>uid://cpio771da8tio::::res://scenes/slime_horizontal.tscn<>uid://c1mxkfutqoqjy::::res://scenes/double_jump.tscn<>uid://bople1wo3pt2r::::res://levels/level_3.tscn
+level_3.tscn::PackedScene::3400706591299428459::1719594374::0::1::::<><>::res://scripts/level_1.gd<>uid://bro0jp3tvpahs::::res://scenes/dmg_zone.tscn<>uid://bvpp1ovj6viig::::res://levels/dungeon.tres<>uid://byom0ia6pli06::::res://scenes/spring.tscn<>uid://cphvrl18ii4lw::::res://scenes/player.tscn<>uid://clgeyq06suaox::::res://scenes/music.tscn<>uid://bdilctpgx52r::::res://scenes/hp_container.tscn<>uid://dfnhfl8evotso::::res://scenes/10_seconds.tscn<>uid://bqgw6b12r2olb::::res://scenes/coin.tscn<>uid://kibcqqehvqbb::::res://scenes/ladder.tscn<>uid://cpio771da8tio::::res://scenes/slime_horizontal.tscn<>uid://c726emjup5akm::::res://scenes/key.tscn<>uid://c8scij2rm72ln::::res://scenes/chest.tscn<>uid://c1mxkfutqoqjy::::res://scenes/double_jump.tscn<>uid://716rcmobio7y::::res://levels/level_4.tscn
+level_4.tscn::PackedScene::2301629527516851360::1719599501::0::1::::<><>::res://scripts/level_1.gd<>uid://bvpp1ovj6viig::::res://levels/dungeon.tres<>uid://cphvrl18ii4lw::::res://scenes/player.tscn<>uid://clgeyq06suaox::::res://scenes/music.tscn<>uid://bdilctpgx52r::::res://scenes/hp_container.tscn<>uid://dfnhfl8evotso::::res://scenes/10_seconds.tscn<>uid://bqgw6b12r2olb::::res://scenes/coin.tscn<>uid://kibcqqehvqbb::::res://scenes/ladder.tscn<>uid://c726emjup5akm::::res://scenes/key.tscn<>uid://cpio771da8tio::::res://scenes/slime_horizontal.tscn<>uid://b5hokk2yrossd::::res://scenes/slime_vertical.tscn<>uid://c8scij2rm72ln::::res://scenes/chest.tscn<>uid://dwaq5cte1pg6u::::res://levels/level_5.tscn<>uid://c1mxkfutqoqjy::::res://scenes/double_jump.tscn<>uid://byom0ia6pli06::::res://scenes/spring.tscn<>uid://b2cnw2tjcwblp::::res://scenes/side_spring_r.tscn<>uid://bro0jp3tvpahs::::res://scenes/dmg_zone.tscn<>uid://cwh20105dnyvo::::res://scenes/heal.tscn
+level_5.tscn::PackedScene::8704441791432494114::1738953185::0::1::::<><>::res://scripts/level_1.gd<>uid://bvpp1ovj6viig::::res://levels/dungeon.tres<>uid://cphvrl18ii4lw::::res://scenes/player.tscn<>uid://clgeyq06suaox::::res://scenes/music.tscn<>uid://bdilctpgx52r::::res://scenes/hp_container.tscn<>uid://dfnhfl8evotso::::res://scenes/10_seconds.tscn<>uid://bqgw6b12r2olb::::res://scenes/coin.tscn<>uid://kibcqqehvqbb::::res://scenes/ladder.tscn<>uid://c726emjup5akm::::res://scenes/key.tscn<>uid://cpio771da8tio::::res://scenes/slime_horizontal.tscn<>uid://c8scij2rm72ln::::res://scenes/chest.tscn<>uid://b3f84an8li1tp::::res://levels/level_6.tscn<>uid://c1mxkfutqoqjy::::res://scenes/double_jump.tscn
+level_6.tscn::PackedScene::4364085664709713229::1719594374::0::1::::<><>::res://scripts/level_1.gd<>uid://bvpp1ovj6viig::::res://levels/dungeon.tres<>uid://cphvrl18ii4lw::::res://scenes/player.tscn<>uid://clgeyq06suaox::::res://scenes/music.tscn<>uid://bdilctpgx52r::::res://scenes/hp_container.tscn<>uid://dfnhfl8evotso::::res://scenes/10_seconds.tscn<>uid://bqgw6b12r2olb::::res://scenes/coin.tscn<>uid://kibcqqehvqbb::::res://scenes/ladder.tscn<>uid://c726emjup5akm::::res://scenes/key.tscn<>uid://cpio771da8tio::::res://scenes/slime_horizontal.tscn<>uid://c8scij2rm72ln::::res://scenes/chest.tscn<>uid://0ig1kp66qyj0::::res://levels/level_7.tscn<>uid://c1mxkfutqoqjy::::res://scenes/double_jump.tscn
+level_7.tscn::PackedScene::1771647395437563067::1719594374::0::1::::<><>::res://scripts/level_1.gd<>uid://bvpp1ovj6viig::::res://levels/dungeon.tres<>uid://cphvrl18ii4lw::::res://scenes/player.tscn<>uid://clgeyq06suaox::::res://scenes/music.tscn<>uid://bdilctpgx52r::::res://scenes/hp_container.tscn<>uid://dfnhfl8evotso::::res://scenes/10_seconds.tscn<>uid://bqgw6b12r2olb::::res://scenes/coin.tscn<>uid://kibcqqehvqbb::::res://scenes/ladder.tscn<>uid://c726emjup5akm::::res://scenes/key.tscn<>uid://cpio771da8tio::::res://scenes/slime_horizontal.tscn<>uid://c8scij2rm72ln::::res://scenes/chest.tscn<>uid://c66p8kq8yyd74::::res://levels/level_8.tscn<>uid://c1mxkfutqoqjy::::res://scenes/double_jump.tscn
+level_8.tscn::PackedScene::7013661468114178633::1719594374::0::1::::<><>::res://scripts/level_1.gd<>uid://bvpp1ovj6viig::::res://levels/dungeon.tres<>uid://cphvrl18ii4lw::::res://scenes/player.tscn<>uid://clgeyq06suaox::::res://scenes/music.tscn<>uid://bdilctpgx52r::::res://scenes/hp_container.tscn<>uid://dfnhfl8evotso::::res://scenes/10_seconds.tscn<>uid://bqgw6b12r2olb::::res://scenes/coin.tscn<>uid://kibcqqehvqbb::::res://scenes/ladder.tscn<>uid://c726emjup5akm::::res://scenes/key.tscn<>uid://cpio771da8tio::::res://scenes/slime_horizontal.tscn<>uid://c8scij2rm72ln::::res://scenes/chest.tscn<>uid://c7n0xikyhbr25::::res://levels/level_9.tscn<>uid://c1mxkfutqoqjy::::res://scenes/double_jump.tscn
+level_9.tscn::PackedScene::7047280709419699440::1719594375::0::1::::<><>::res://scripts/level_1.gd<>uid://bvpp1ovj6viig::::res://levels/dungeon.tres<>uid://cphvrl18ii4lw::::res://scenes/player.tscn<>uid://clgeyq06suaox::::res://scenes/music.tscn<>uid://bdilctpgx52r::::res://scenes/hp_container.tscn<>uid://dfnhfl8evotso::::res://scenes/10_seconds.tscn<>uid://bqgw6b12r2olb::::res://scenes/coin.tscn<>uid://kibcqqehvqbb::::res://scenes/ladder.tscn<>uid://c726emjup5akm::::res://scenes/key.tscn<>uid://cpio771da8tio::::res://scenes/slime_horizontal.tscn<>uid://c8scij2rm72ln::::res://scenes/chest.tscn<>uid://bmk476vtohcmv::::res://levels/level_10.tscn<>uid://c1mxkfutqoqjy::::res://scenes/double_jump.tscn
+level_10.tscn::PackedScene::3251150184632278381::1719594375::0::1::::<><>::res://scripts/level_1.gd<>uid://bvpp1ovj6viig::::res://levels/dungeon.tres<>uid://cphvrl18ii4lw::::res://scenes/player.tscn<>uid://clgeyq06suaox::::res://scenes/music.tscn<>uid://bdilctpgx52r::::res://scenes/hp_container.tscn<>uid://dfnhfl8evotso::::res://scenes/10_seconds.tscn<>uid://bqgw6b12r2olb::::res://scenes/coin.tscn<>uid://kibcqqehvqbb::::res://scenes/ladder.tscn<>uid://c726emjup5akm::::res://scenes/key.tscn<>uid://cpio771da8tio::::res://scenes/slime_horizontal.tscn<>uid://c8scij2rm72ln::::res://scenes/chest.tscn<>uid://bwckr8k8txhhu::::res://levels/congratulations.tscn<>uid://c1mxkfutqoqjy::::res://scenes/double_jump.tscn
+main_menu.tscn::PackedScene::1916967075531656690::1738953185::0::1::::<><>::res://scripts/main_menu.gd<>uid://c3dgcovmkweb2::::res://assets/SFX/tile_screen2.png<>uid://gvsy84uax5s3::::res://assets/SFX/Cool Text.png<>uid://b1h7wd4rcrrt6::::res://assets/brackeys_platformer_assets/fonts/PixelOperator8-Bold.ttf<>uid://b41tyd1arpo6a::::res://assets/SFX/Stream Loops 2024-03-30_01_L02.ogg<>uid://bschpqb2sakye::::res://scenes/keyBIG.tscn<>uid://ckfhcyhbncdcy::::res://assets/SFX/path.png<>uid://ctkagtey2oo3l::::res://scenes/chest_big.tscn
+::res://scenes/::1738953185
+10_seconds.tscn::PackedScene::7537477756936906814::1719514809::0::1::::<><>::res://scripts/10cent.gd<>uid://efm51vti67eq::::res://assets/SFX/hescoming.mp3
+chest.tscn::PackedScene::7126368242560716943::1719514809::0::1::::<><>::res://scripts/chest.gd<>uid://c06ucbsyqk8y6::::res://assets/SFX/door.wav
+chest_big.tscn::PackedScene::6127084894062813595::1719513762::0::1::::<><>::uid://c321stc3ng7jl::::res://assets/Dungeon Tile Set/Dungeon Tile Set.png
+coin.tscn::PackedScene::3523219675816708727::1738953185::0::1::::<><>::uid://bcf3l05et6eso::::res://assets/DampDungeons/Animations/Dungeon_ObjectsDungeon.png<>res://scripts/coin.gd<>uid://c1wqqdl1jts44::::res://assets/SFX/coin.mp3
+credits.tscn::PackedScene::2521829503021477326::1719599500::0::1::::<><>::uid://2xxvryb46n3p::::res://assets/brackeys_platformer_assets/fonts/PixelOperator8.ttf<>res://scripts/credits.gd<>uid://rbt1kpd7viwa::::res://assets/SFX/Stream Loops 2024-05-08.ogg
+dmg_zone.tscn::PackedScene::3610067143057495848::1719264883::0::1::::<><>::res://scripts/dmg_zone.gd<>uid://ct0l7r7bvu4ry::::res://assets/SFX/hurt.mp3<>uid://ddynjjmufwebd::::res://assets/SFX/death.mp3<>uid://d2y8mdwwx6vwb::::res://assets/SFX/death(rare).mp3
+double_jump.tscn::PackedScene::6623938478194501594::1738953185::0::1::::<><>::res://scripts/double_jump.gd<>uid://bcf3l05et6eso::::res://assets/DampDungeons/Animations/Dungeon_ObjectsDungeon.png<>uid://qffsakxeux68::::res://assets/SFX/jump_alternative.mp3
+heal.tscn::PackedScene::6333131980948475216::1719009742::0::1::::<><>::res://scripts/heal.gd<>uid://bcf3l05et6eso::::res://assets/DampDungeons/Animations/Dungeon_ObjectsDungeon.png<>uid://deq213oadi4y0::::res://assets/SFX/heal.mp3
+heart_gui.tscn::PackedScene::5201798103404058644::1719263783::0::1::::<><>::res://scripts/heart_gui.gd<>uid://brh0q7n1lkad3::::res://assets/SFX/heartass4.png
+hp_container.tscn::PackedScene::76887491663770455::1719009742::0::1::::<><>::res://scripts/hp_container.gd
+key.tscn::PackedScene::7076512578227606784::1719264259::0::1::::<><>::res://scripts/key.gd<>uid://dnesjkkidry1v::::res://assets/free_rotating_key_frakassets/key_32x32_24f.png<>uid://c6g5nq0ttyd36::::res://assets/SFX/key.mp3
+keyBIG.tscn::PackedScene::3654401273712971804::1719513762::0::1::::<><>::res://scripts/key.gd<>uid://dnesjkkidry1v::::res://assets/free_rotating_key_frakassets/key_32x32_24f.png<>uid://c6g5nq0ttyd36::::res://assets/SFX/key.mp3
+ladder.tscn::PackedScene::718468612275791227::1719260038::0::1::::<><>::res://scripts/ladder.gd
+moving_key.tscn::PackedScene::5755406380932841357::1719390294::0::1::::<><>::res://scripts/moving_key.gd<>uid://dnesjkkidry1v::::res://assets/free_rotating_key_frakassets/key_32x32_24f.png
+music.tscn::PackedScene::5557591521380751827::1718764319::0::1::::<><>::uid://ctp3w5xspaffq::::res://assets/SFX/Dungeon-Crawler.mp3
+player.tscn::PackedScene::5841430701011759712::1719514809::0::1::::<><>::uid://2h31vfvdvddb::::res://assets/Tiny RPG Character Asset Pack v1.02 -Free Soldier&Orc/Orc/Orc/Orc-Idle.png<>res://scripts/player.gd<>uid://xgk10nqgcihh::::res://assets/Tiny RPG Character Asset Pack v1.02 -Free Soldier&Orc/Orc/Orc/Orc.png<>uid://b0whaw7f6tq26::::res://assets/SFX/jump.mp3
+side_spring_l.tscn::PackedScene::7250144983068789778::1719595062::0::1::::<><>::res://scripts/side_spring_l.gd<>uid://c32q4sow2j2wr::::res://assets/SFX/sidespring.png<>uid://ixofpy6tbdqd::::res://assets/SFX/spring.mp3
+side_spring_r.tscn::PackedScene::4286478273694162233::1719595062::0::1::::<><>::res://scripts/side_spring.gd<>uid://c32q4sow2j2wr::::res://assets/SFX/sidespring.png<>uid://ixofpy6tbdqd::::res://assets/SFX/spring.mp3
+slime_deadly.tscn::PackedScene::7835592510096129590::1719390294::0::1::::<><>::res://scripts/slime_deadly.gd<>uid://or0de4tx46py::::res://assets/DampDungeons/Animations/Dungeon_Slimes1.png<>uid://bro0jp3tvpahs::::res://scenes/dmg_zone.tscn<>uid://nx82j8gv6rsn::::res://assets/SFX/squid(loop).mp3
+slime_horizontal.tscn::PackedScene::5843097948342598226::1738953185::0::1::::<><>::uid://or0de4tx46py::::res://assets/DampDungeons/Animations/Dungeon_Slimes1.png<>res://scripts/slime_horizontal.gd<>uid://bro0jp3tvpahs::::res://scenes/dmg_zone.tscn
+slime_vertical.tscn::PackedScene::4507405101007230703::1738953185::0::1::::<><>::res://scripts/side_spring_l.gd<>uid://or0de4tx46py::::res://assets/DampDungeons/Animations/Dungeon_Slimes1.png<>uid://bro0jp3tvpahs::::res://scenes/dmg_zone.tscn
+spring.tscn::PackedScene::4100627889939321913::1719260038::0::1::::<><>::res://scripts/spring.gd<>uid://bjfnbigv4s6xq::::res://assets/SFX/spring2.png<>uid://ixofpy6tbdqd::::res://assets/SFX/spring.mp3
+win_music.tscn::PackedScene::2295960389415159092::1719430106::0::1::::<><>::res://scripts/win_music.gd<>uid://bhytokrc301f3::::res://assets/SFX/win.mp3<>uid://djut5lhihrap8::::res://assets/SFX/win(rare).mp3
+::res://scripts/::1738948563
+10cent.gd::GDScript::-1::1719382898::0::1::::<>Node<>::
+AnimatedSprite2D.gd::GDScript::-1::1719265415::0::1::::<>AnimatedSprite2D<>::
+chest.gd::GDScript::-1::1738948563::0::1::::<>Area2D<>::
+coin.gd::GDScript::-1::1719016189::0::1::::<>Area2D<>::
+congratulations.gd::GDScript::-1::1719601159::0::1::::<>Node2D<>::
+credits.gd::GDScript::-1::1719429164::0::1::::<>Node<>::
+dmg_zone.gd::GDScript::-1::1719382358::0::1::::<>Area2D<>::
+double_jump.gd::GDScript::-1::1719373529::0::1::::<>Area2D<>::
+Game Manager.gd::GDScript::-1::1738755012::0::1::::<>Node<>::
+heal.gd::GDScript::-1::1719008872::0::1::::<>Area2D<>::
+heart_gui.gd::GDScript::-1::1719002100::0::1::::<>Panel<>::
+hp_container.gd::GDScript::-1::1719002433::0::1::::<>HBoxContainer<>::
+key.gd::GDScript::-1::1719292296::0::1::::<>Area2D<>::
+ladder.gd::GDScript::-1::1719011241::0::1::::<>Area2D<>::
+level_1.gd::GDScript::-1::1719390530::0::1::::<>Node2D<>::
+main_menu.gd::GDScript::-1::1719430261::0::1::::<>Node<>::
+moving_key.gd::GDScript::-1::1738755012::0::1::::<>CharacterBody2D<>::
+player.gd::GDScript::-1::1719387887::0::1::::PlayerSidescroller<>CharacterBody2D<>::
+side_spring.gd::GDScript::-1::1719260038::0::1::::<>Area2D<>::
+side_spring_l.gd::GDScript::-1::1738755012::0::1::::<>Node2D<>::
+slime_deadly.gd::GDScript::-1::1738755012::0::1::::<>CharacterBody2D<>::
+slime_horizontal.gd::GDScript::-1::1719266002::0::1::::<>CharacterBody2D<>::
+spring.gd::GDScript::-1::1719259982::0::1::::<>Area2D<>::
+win_music.gd::GDScript::-1::1719430074::0::1::::<>Node<>::

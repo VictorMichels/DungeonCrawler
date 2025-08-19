@@ -1,0 +1,33 @@
+[gd_scene load_steps=5 format=3 uid="uid://ctkagtey2oo3l"]
+
+[ext_resource type="Texture2D" uid="uid://c321stc3ng7jl" path="res://assets/Dungeon Tile Set/Dungeon Tile Set.png" id="1_3v64l"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ocq87"]
+atlas = ExtResource("1_3v64l")
+region = Rect2(192, 140, 16, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kq6b6"]
+atlas = ExtResource("1_3v64l")
+region = Rect2(208, 140, 16, 20)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_msh6m"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ocq87")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kq6b6")
+}],
+"loop": true,
+"name": &"default",
+"speed": 1.0
+}]
+
+[node name="chestBIG" type="Area2D"]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(16, -20)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_msh6m")
+autoplay = "default"

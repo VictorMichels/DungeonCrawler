@@ -1,0 +1,28 @@
+[gd_scene load_steps=5 format=3 uid="uid://dbka3f40wd7us"]
+
+[ext_resource type="Script" path="res://scripts/side_spring_l.gd" id="1_53wd8"]
+[ext_resource type="Texture2D" uid="uid://c32q4sow2j2wr" path="res://assets/SFX/sidespring.png" id="1_ibbx7"]
+[ext_resource type="AudioStream" uid="uid://ixofpy6tbdqd" path="res://assets/SFX/spring.mp3" id="3_7cjmd"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fa8k3"]
+size = Vector2(7, 20)
+
+[node name="side_spring_l" type="Area2D"]
+position = Vector2(15, -16)
+collision_mask = 2
+script = ExtResource("1_53wd8")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(1, 0)
+texture = ExtResource("1_ibbx7")
+flip_h = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-7.5, 0)
+shape = SubResource("RectangleShape2D_fa8k3")
+
+[node name="spring_audio" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("3_7cjmd")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]

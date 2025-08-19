@@ -1,0 +1,66 @@
+[gd_scene load_steps=10 format=3 uid="uid://b5hokk2yrossd"]
+
+[ext_resource type="Script" path="res://scripts/side_spring_l.gd" id="1_2ux7r"]
+[ext_resource type="Texture2D" uid="uid://or0de4tx46py" path="res://assets/DampDungeons/Animations/Dungeon_Slimes1.png" id="2_xbrua"]
+[ext_resource type="PackedScene" uid="uid://bro0jp3tvpahs" path="res://scenes/dmg_zone.tscn" id="3_2bwb4"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x73xm"]
+atlas = ExtResource("2_xbrua")
+region = Rect2(72, 96, 24, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wxmsr"]
+atlas = ExtResource("2_xbrua")
+region = Rect2(96, 96, 24, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xjxbj"]
+atlas = ExtResource("2_xbrua")
+region = Rect2(120, 96, 24, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mspu3"]
+atlas = ExtResource("2_xbrua")
+region = Rect2(96, 64, 24, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_1ij1o"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x73xm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wxmsr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xjxbj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mspu3")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ajof6"]
+radius = 6.08276
+
+[node name="slime_vertical" type="Node2D"]
+z_index = 5
+script = ExtResource("1_2ux7r")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(12, -15)
+sprite_frames = SubResource("SpriteFrames_1ij1o")
+autoplay = "default"
+frame_progress = 0.931078
+
+[node name="dmg_zone" parent="." instance=ExtResource("3_2bwb4")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="dmg_zone"]
+position = Vector2(12, -6)
+shape = SubResource("CircleShape2D_ajof6")
+
+[node name="jump_timer" type="Timer" parent="."]
+wait_time = 2.0
+autostart = true
+
+[connection signal="timeout" from="jump_timer" to="." method="_on_jump_timer_timeout"]
